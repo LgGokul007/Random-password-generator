@@ -1,0 +1,50 @@
+body{
+    background-image: url(./ChatGPT\ Image\ Apr\ 19\,\ 2026\,\ 07_22_44\ PM.png);
+    text-align: center;
+    margin-top: 30px;
+}
+
+#heading{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    color: #E6F1FF;
+    
+}
+
+#generate-btn{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    background-color: #00FF9F;
+    color: #0A0F1C;
+    border: none;
+}
+
+#select-btn{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+
+}
+
+#pass-one,#pass-key1,#pass-key2,#pass-key3,#pass-two,#pass-three{
+    margin-top: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: #FFFFFF;
+    
+}
+#pass-key1,#pass-key2,#pass-key3{
+    color: bisque;
+}
+
+#copybtn{
+    margin-left: 10px;
+    border-radius: 10px;
+    font-size: large;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+}
